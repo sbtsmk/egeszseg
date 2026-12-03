@@ -1,0 +1,1 @@
+https://egeszseges.netlify.app/
